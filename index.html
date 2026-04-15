@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta de Satisfacción - Curso Antigravity</title>
+    <meta name="description" content="Encuesta de satisfacción para los estudiantes del curso Antigravity.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+    
+    <main class="container">
+        <header class="form-header">
+            <h1>Curso <span class="highlight">Antigravity</span></h1>
+            <p>Tu opinión nos ayuda a mejorar. Por favor, completa esta breve encuesta.</p>
+        </header>
+
+        <form id="surveyForm" class="glass-form">
+            <div class="form-group">
+                <label for="id_estudiante">ID de Estudiante</label>
+                <input type="text" id="id_estudiante" name="id_estudiante" required placeholder="Ej: ALU-2023-458" autocomplete="off">
+            </div>
+
+            <div class="form-group">
+                <label>Nivel de Satisfacción General</label>
+                <div class="rating-group">
+                    <input type="radio" id="sat-1" name="nivel_satisfaccion" value="1" required>
+                    <label for="sat-1">1</label>
+                    <input type="radio" id="sat-2" name="nivel_satisfaccion" value="2">
+                    <label for="sat-2">2</label>
+                    <input type="radio" id="sat-3" name="nivel_satisfaccion" value="3">
+                    <label for="sat-3">3</label>
+                    <input type="radio" id="sat-4" name="nivel_satisfaccion" value="4">
+                    <label for="sat-4">4</label>
+                    <input type="radio" id="sat-5" name="nivel_satisfaccion" value="5">
+                    <label for="sat-5">5</label>
+                    <div class="rating-labels">
+                        <span>Muy insatisfecho</span>
+                        <span>Muy satisfecho</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Claridad del Contenido</label>
+                <div class="rating-group">
+                    <input type="radio" id="clar-1" name="claridad_contenido" value="1" required>
+                    <label for="clar-1">1</label>
+                    <input type="radio" id="clar-2" name="claridad_contenido" value="2">
+                    <label for="clar-2">2</label>
+                    <input type="radio" id="clar-3" name="claridad_contenido" value="3">
+                    <label for="clar-3">3</label>
+                    <input type="radio" id="clar-4" name="claridad_contenido" value="4">
+                    <label for="clar-4">4</label>
+                    <input type="radio" id="clar-5" name="claridad_contenido" value="5">
+                    <label for="clar-5">5</label>
+                    <div class="rating-labels">
+                        <span>Muy poco claro</span>
+                        <span>Muy claro</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Aplicabilidad Práctica</label>
+                <div class="rating-group">
+                    <input type="radio" id="app-1" name="aplicabilidad_practica" value="1" required>
+                    <label for="app-1">1</label>
+                    <input type="radio" id="app-2" name="aplicabilidad_practica" value="2">
+                    <label for="app-2">2</label>
+                    <input type="radio" id="app-3" name="aplicabilidad_practica" value="3">
+                    <label for="app-3">3</label>
+                    <input type="radio" id="app-4" name="aplicabilidad_practica" value="4">
+                    <label for="app-4">4</label>
+                    <input type="radio" id="app-5" name="aplicabilidad_practica" value="5">
+                    <label for="app-5">5</label>
+                    <div class="rating-labels">
+                        <span>Nada aplicable</span>
+                        <span>Muy aplicable</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="comentarios_adicionales">Comentarios Adicionales</label>
+                <textarea id="comentarios_adicionales" name="comentarios_adicionales" rows="4" placeholder="¿Qué te ha parecido el curso? ¿Qué mejorarías?"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                <span>Enviar Respuestas</span>
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div id="successMessage" class="success-message hidden">
+                ¡Gracias por tus comentarios!
+            </div>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
